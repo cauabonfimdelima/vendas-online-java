@@ -1,0 +1,26 @@
+package entities;
+
+public class Produto {
+	private String nomeProduto;
+	private double preco;
+
+	public Produto(String nomeProduto, double preco) {
+		this.nomeProduto = nomeProduto;
+		this.preco = preco;
+	}
+	public Produto() {
+		
+	}
+	public String getNomeProduto() {
+		return nomeProduto;
+	}
+	public void setNomeProduto(String nomeProduto) {
+		this.nomeProduto = nomeProduto;
+	}
+	public void setPreco(double preco) {
+		this.preco = preco;
+	}
+	public double getPreco() {
+		return preco;
+	}
+}
